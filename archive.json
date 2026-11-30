@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "Report 2026-11-30",
+    "url": "reports/2026-11-30.html",
+    "tickers": [
+      "TSLA",
+      "QCOM",
+      "MU",
+      "SNDK",
+      "MCHP",
+      "MRVL",
+      "CRWD",
+      "SHOP",
+      "PLTR",
+      "AAPL",
+      "AMD",
+      "GOOGL",
+      "INTU",
+      "ORCL",
+      "NVDA",
+      "VRTX",
+      "AMBA",
+      "CRM",
+      "MDB",
+      "CRDO"
+    ]
+  },
+  {
     "date": "2026-11-27",
     "title": "Report 2026-11-27",
     "url": "reports/2026-11-27.html",
