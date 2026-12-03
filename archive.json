@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "Report 2026-12-03",
+    "url": "reports/2026-12-03.html",
+    "tickers": [
+      "SNOW",
+      "MU",
+      "ZS",
+      "TSLA",
+      "CRWD",
+      "PLTR",
+      "APLD",
+      "VRTX",
+      "GOOGL",
+      "UNH",
+      "CRM",
+      "MDB",
+      "AMD",
+      "NVDA",
+      "CRDO",
+      "COIN",
+      "MSTR",
+      "PCVX",
+      "AVGO",
+      "RBRK"
+    ]
+  },
+  {
     "date": "2026-12-02",
     "title": "Report 2026-12-02",
     "url": "reports/2026-12-02.html",
