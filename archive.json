@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Report 2026-12-09",
+    "url": "reports/2026-12-09.html",
+    "tickers": [
+      "CHWY",
+      "GME",
+      "AMZN",
+      "PLTR",
+      "AVGO",
+      "MU",
+      "META",
+      "GOOGL",
+      "WMT",
+      "SNPS",
+      "MSTR",
+      "NVDA",
+      "LULU",
+      "TSLA",
+      "AMD",
+      "AZO",
+      "ADBE",
+      "COIN",
+      "CEG",
+      "QCOM"
+    ]
+  },
+  {
     "date": "2026-12-08",
     "title": "Report 2026-12-08",
     "url": "reports/2026-12-08.html",
