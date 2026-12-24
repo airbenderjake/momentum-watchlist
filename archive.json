@@ -1,9 +1,30 @@
 [
   {
     "date": "2026-12-24",
-    "title": "Report 2026-12-24",
+    "title": "Morning Momentum Watchlist \u2014 Thursday, December 24, 2026",
     "url": "reports/2026-12-24.html",
-    "tickers": []
+    "tickers": [
+      "HOOD",
+      "NVDA",
+      "AVGO",
+      "AMD",
+      "PLTR",
+      "CRWV",
+      "COIN",
+      "INTC",
+      "COHR",
+      "WOLF",
+      "USAR",
+      "CRML",
+      "LEN",
+      "GOOGL",
+      "MP",
+      "UAMY",
+      "XRX",
+      "KBH",
+      "ALAB",
+      "EXE"
+    ]
   },
   {
     "date": "2026-12-23",
