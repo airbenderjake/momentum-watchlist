@@ -1,5 +1,32 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Report 2027-01-01",
+    "url": "reports/2027-01-01.html",
+    "tickers": [
+      "FCX",
+      "HBM",
+      "XOM",
+      "COP",
+      "SCCO",
+      "CRWD",
+      "PANW",
+      "RBRK",
+      "S",
+      "PLTR",
+      "MU",
+      "NVDA",
+      "UAL",
+      "APLD",
+      "LEN",
+      "AMD",
+      "GEV",
+      "GOOGL",
+      "MSTR",
+      "COIN"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "title": "Report 2026-12-31",
     "url": "reports/2026-12-31.html",
